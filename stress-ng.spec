@@ -2,11 +2,11 @@
 
 Name:		stress-ng
 Version:	0.21.04
-Release:	1
+Release:	2
 Summary:	Stress test a computer system in various ways
 Group:    System/Kernel and hardware 
 License:	GPLv2+
-URL:		https://kernel.ubuntu.com/~cking/%{name}
+URL:		https://github.com/ColinIanKing/stress-ng
 Source0:  https://github.com/ColinIanKing/stress-ng/archive/refs/tags/V%{version}/%{name}-%{version}.tar.gz
 #Source0:	http://kernel.ubuntu.com/~cking/tarballs/%{name}/%{name}-%{version}.tar.xz
 #Patch0:		stress-ng-0.10.17-clang.patch
